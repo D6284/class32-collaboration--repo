@@ -1,0 +1,3 @@
+attendance
+i love git
+more grace to git
